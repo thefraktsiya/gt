@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap');
+.frk-sig5{display:flex;justify-content:center;padding:10px 0}
+.frk-sig5-box{background:var(--sig-bg,#1e1e1e);padding:14px 18px;border-radius:6px;font-family:'PT Sans',sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+.frk-sig5-player{display:flex;gap:16px;align-items:center;background:var(--sig-card,#262626);padding:10px 18px 10px 12px;border-radius:6px}
+.frk-sig5-disc{position:relative;width:64px;height:64px;flex:none}
+.frk-sig5-vinyl{position:relative;width:100%;height:100%;border-radius:50%;background:repeating-radial-gradient(circle,#121212 0 1px,#1d1d1d 1.5px 2px);box-shadow:0 0 0 1px #3a3a3a;display:flex;align-items:center;justify-content:center;animation:frkSig5Spin var(--sig-speed,5s) linear infinite}
+.frk-sig5-disc:hover .frk-sig5-vinyl{animation-play-state:paused}
+.frk-sig5-label{position:relative;width:26px;height:26px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px var(--sig-accent,#b8561f)}
+.frk-sig5-label img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;display:block;filter:grayscale(1) contrast(1.1);transition:filter .4s}
+.frk-sig5-label::after{content:'';position:absolute;inset:0;background:var(--sig-filter,#b8561f);mix-blend-mode:color;opacity:var(--sig-filter-force,.85);transition:opacity .4s;pointer-events:none}
+.frk-sig5-disc:hover .frk-sig5-label img{filter:none}
+.frk-sig5-disc:hover .frk-sig5-label::after{opacity:0}
+.frk-sig5-hole{position:absolute;top:50%;left:50%;width:3px;height:3px;margin:-1.5px 0 0 -1.5px;border-radius:50%;background:#111;z-index:1}
+.frk-sig5-disc::after{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 10%,rgba(255,255,255,.07) 15%,transparent 22% 60%,rgba(255,255,255,.05) 65%,transparent 72%);pointer-events:none}
+.frk-sig5-info{width:var(--sig-width,240px);display:flex;flex-direction:column;align-items:center;text-align:center}
+.frk-sig5-lbl{font-size:7px;letter-spacing:2px;text-transform:uppercase;color:var(--sig-accent,#b8561f)}
+.frk-sig5-ttl{margin:0;padding:0;max-width:100%;font-family:'PT Sans',sans-serif;font-size:9px;font-style:normal;font-weight:700;letter-spacing:.6px;line-height:11px;color:var(--sig-txt,#f2f2f2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frk-sig5-art{margin:1px 0 0;padding:0;font-size:7px;line-height:8px;letter-spacing:2px;text-transform:uppercase;color:var(--sig-sub,#b0b0b0)}
+.frk-sig5-prog{display:flex;align-items:center;gap:6px;width:var(--sig-bar,150px);margin-top:6px}
+.frk-sig5-prog small{display:inline-block;flex:none;margin:0;padding:0;font-size:7px!important;line-height:7px;letter-spacing:.5px;color:var(--sig-sub,#b0b0b0);font-variant-numeric:tabular-nums}
+.frk-sig5-bar{position:relative;flex:1;height:1px;background:var(--sig-line,#444)}
+.frk-sig5-bar span{position:absolute;left:0;top:0;width:0;height:1px;background:var(--sig-accent,#b8561f);animation:frkSig5Prog var(--sig-duree,20s) linear infinite}
+.frk-sig5-bar span::after{content:'';position:absolute;right:-3px;top:-2.5px;width:6px;height:6px;border-radius:50%;background:var(--sig-accent,#b8561f)}
+.frk-sig5-bar span::before{content:'';position:absolute;right:-3px;top:-2.5px;width:6px;height:6px;border-radius:50%;box-shadow:0 0 0 1px var(--sig-accent,#b8561f);animation:frkSig5Pulse 1.4s ease-out infinite}
+.frk-sig5-ctrl{display:flex;justify-content:center;align-items:center;gap:7px;margin-top:6px}
+.frk-sig5-btn{position:relative;display:block;width:15px;height:15px;border-radius:50%;box-shadow:0 0 0 1px #6a6a6a;transition:box-shadow .3s}
+.frk-sig5-btn:hover{box-shadow:0 0 0 1px var(--sig-accent,#b8561f)}
+.frk-sig5-btn::before{content:'';position:absolute;left:6px;top:4.5px;border-style:solid;border-width:3px 4px 3px 0;border-color:transparent var(--sig-txt,#f2f2f2) transparent transparent}
+.frk-sig5-btn::after{content:'';position:absolute;left:4.5px;top:4.5px;width:1px;height:6px;background:var(--sig-txt,#f2f2f2)}
+.frk-sig5-next{transform:scaleX(-1)}
+.frk-sig5-play{width:19px;height:19px;border-radius:50%;background:var(--sig-accent,#b8561f);display:flex;align-items:center;justify-content:center;gap:2px}
+.frk-sig5-play i{display:block;width:2px;height:7px;background:var(--sig-bg,#1e1e1e)}
+@keyframes frkSig5Spin{to{transform:rotate(360deg)}}
+@keyframes frkSig5Prog{from{width:0}to{width:100%}}
+@keyframes frkSig5Pulse{from{transform:scale(1);opacity:1}to{transform:scale(2.6);opacity:0}}
