@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap');
 .frk-sig5{display:flex;justify-content:center;padding:10px 0}
 .frk-sig5-box{background:var(--sig-bg,#1e1e1e);padding:14px 18px;border-radius:6px;font-family:'PT Sans',sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
-.frk-sig5-player{display:flex;gap:16px;align-items:center;background:var(--sig-card,#262626);padding:10px 18px 10px 12px;border-radius:6px}
+.frk-sig5-player{position:relative;display:flex;gap:16px;align-items:center;background:var(--sig-card,#262626);padding:10px 18px 10px 12px;border-radius:6px}
 .frk-sig5-disc{position:relative;width:64px;height:64px;flex:none}
 .frk-sig5-vinyl{position:relative;width:100%;height:100%;border-radius:50%;background:repeating-radial-gradient(circle,#121212 0 1px,#1d1d1d 1.5px 2px);box-shadow:0 0 0 1px #3a3a3a;display:flex;align-items:center;justify-content:center;animation:frkSig5Spin var(--sig-speed,5s) linear infinite}
 .frk-sig5-disc:hover .frk-sig5-vinyl{animation-play-state:paused}
@@ -30,6 +30,11 @@
 .frk-sig5-next{transform:scaleX(-1)}
 .frk-sig5-play{width:19px;height:19px;border-radius:50%;background:var(--sig-accent,#b8561f);display:flex;align-items:center;justify-content:center;gap:2px}
 .frk-sig5-play i{display:block;width:2px;height:7px;background:var(--sig-bg,#1e1e1e)}
+.frk-sig5-copy{position:absolute;right:5px;bottom:3px;font-size:9px;line-height:9px;color:var(--sig-sub,#b0b0b0);opacity:.5;cursor:default;transition:opacity .3s,color .3s;z-index:2}
+.frk-sig5-copy::before{content:'\00a9'}
+.frk-sig5-copy::after{content:'credits to fraktsiya';position:absolute;right:calc(100% + 5px);bottom:0;white-space:nowrap;font-size:7px;line-height:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--sig-txt,#f2f2f2);opacity:0;transform:translateX(4px);transition:opacity .3s,transform .3s;pointer-events:none}
+.frk-sig5-copy:hover{opacity:1;color:var(--sig-accent,#b8561f)}
+.frk-sig5-copy:hover::after{opacity:1;transform:none}
 @keyframes frkSig5Spin{to{transform:rotate(360deg)}}
 @keyframes frkSig5Prog{from{width:0}to{width:100%}}
 @keyframes frkSig5Pulse{from{transform:scale(1);opacity:1}to{transform:scale(2.6);opacity:0}}
