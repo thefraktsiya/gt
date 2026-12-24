@@ -24,16 +24,17 @@
 .nh-sig .nh-txt b,.nh-sig .nh-txt i{color:#5F8069!important}
 [data-color-scheme="dark"] .nh-sig .nh-txt{background:#0e0e0e;color:#cfcfcf}
 [data-color-scheme="dark"] .nh-sig .nh-txt b,[data-color-scheme="dark"] .nh-sig .nh-txt i{color:var(--rp)!important}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b){margin:6px 0;text-align:justify}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) br{display:none}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b){display:block;width:fit-content;margin:9px 0 4px;padding:3px 11px;background:#fdf9f6;border-radius:8px;font:italic 500 13px/1.3 Poppins,sans-serif!important;color:#4f6f59!important}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b)::before{content:"› ";color:#75957F}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b):first-child{margin-top:0}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b) a{font:inherit!important;color:inherit!important;text-decoration:underline;text-underline-offset:3px}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > :is(a,i){color:#5F8069!important;font-style:normal;text-decoration:none}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > :is(a,i):has(+ :is(a,i))::after{content:"\a0⋆";color:#a9a19a}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > i{color:inherit!important;opacity:.7}
-.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > a:hover{color:#4f6f59!important;text-decoration:underline}
-[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b){background:#0d0d0d;color:#B9CBB0!important}
-[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > a{color:#75957F!important}
-[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > a:hover{color:#B9CBB0!important}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content{display:block;margin:6px 0;text-align:justify}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content br{display:none}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content div[align="center"]{margin:8px 0;text-align:center}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b){display:block;width:fit-content;margin:9px 0 4px;padding:3px 11px;background:#fdf9f6;border-radius:8px;font:italic 500 13px/1.3 Poppins,sans-serif!important;color:#4f6f59!important}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b)::before{content:"› ";color:#75957F}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b):first-child{margin-top:0}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b) a{font:inherit!important;color:inherit!important;text-decoration:underline;text-underline-offset:3px}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(a,i):not(:is(strong,b) *){color:#5F8069!important;font-style:normal;text-decoration:none}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(a,i):is(:has(+ :is(a,i)),:has(+ br + :is(a,i)))::after{content:"\a0⋆";color:#a9a19a}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content i:not(:is(strong,b) *){color:inherit!important;opacity:.7}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content a:not(:is(strong,b) *):hover{color:#4f6f59!important;text-decoration:underline}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b){background:#0d0d0d;color:#B9CBB0!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets .field_content a:not(:is(strong,b) *){color:#75957F!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets .field_content a:not(:is(strong,b) *):hover{color:#B9CBB0!important}
