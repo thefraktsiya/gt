@@ -28,13 +28,12 @@
 .post_profile[id="1280"] .field-liens-and-sujets .field_content *{font-size:inherit!important}
 .post_profile[id="1280"] .field-liens-and-sujets .field_content br{display:none}
 .post_profile[id="1280"] .field-liens-and-sujets .field_content div[align="center"]{margin:8px 0;text-align:center}
-.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b){display:block;width:fit-content;margin:9px 0 4px;padding:3px 10px;background:var(--neutralDark);border-radius:8px;font-family:Poppins,sans-serif!important;font-style:italic;font-weight:500!important;line-height:1.3;color:var(--textColorAccent)!important}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b){display:block;width:fit-content;margin:9px 0 4px;padding:3px 10px;background:var(--neutralDark);border-radius:8px;font-family:Poppins,sans-serif!important;font-style:italic;font-weight:500!important;line-height:1.3;color:var(--textColor)!important}
 .post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b)::before{content:"› ";color:var(--accU)}
 .post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b):first-child{margin-top:0}
 .post_profile[id="1280"] .field-liens-and-sujets .field_content :is(strong,b) a{font:inherit!important;color:inherit!important}
 .post_profile[id="1280"] .field-liens-and-sujets .field_content a,.post_profile[id="1280"] .field-liens-and-sujets .field_content a:hover{text-decoration:none!important}
 .post_profile[id="1280"] .field-liens-and-sujets .field_content :is(a,i):not(:is(strong,b) *){color:var(--accU)!important;font-style:normal}
-.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(a,i):is(:has(+ :is(a,i)),:has(+ br + :is(a,i)))::after{content:"\a0⋆";color:var(--liensfofo);pointer-events:none}
-.post_profile[id="1280"] .field-liens-and-sujets .field_content i:not(:is(strong,b) *){color:var(--liensfofo)!important}
-.post_profile[id="1280"] .field-liens-and-sujets .field_content a:hover{color:var(--textColor)!important}
-.post_profile[id="1280"] .field-liens-and-sujets .field_content a:not(:is(strong,b) *):hover{color:var(--textColor)!important}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content :is(a,i):is(:has(+ :is(a,i)),:has(+ br + :is(a,i)))::after{content:"\a0⋆";color:var(--textColor);pointer-events:none}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content i:not(:is(strong,b) *){color:var(--textColor)!important}
+.post_profile[id="1280"] .field-liens-and-sujets .field_content a:not(:is(strong,b) *):hover{color:var(--accentClr)!important}
