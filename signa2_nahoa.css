@@ -11,3 +11,4 @@
 .post_profile[id="1280"] .field-les-petits-details div[align="center"] img{display:block;width:170px!important;height:auto!important;max-width:100%;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;filter:brightness(1.25);mix-blend-mode:multiply}
 .post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"]{position:relative;width:fit-content;max-width:160px;margin:-18px auto 12px;padding:5px 8px;background:#0d0d0d;border-radius:10px;color:#eee!important;font-size:10px;line-height:1.4}
 .post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"] font[color$="B9CBB0"]{color:#B9CBB0!important;font-weight:400!important}
+.post_profile[id="1280"] font[face="georgia" i],.post_profile[id="1280"] font[face="georgia" i] *{font-family:'Poppins',sans-serif!important}
