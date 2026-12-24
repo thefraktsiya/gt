@@ -27,3 +27,16 @@
 .nh-sig .nh-txt b,.nh-sig .nh-txt i{color:#5F8069!important}
 [data-color-scheme="dark"] .nh-sig .nh-txt{background:#0e0e0e;color:#cfcfcf}
 [data-color-scheme="dark"] .nh-sig .nh-txt b,[data-color-scheme="dark"] .nh-sig .nh-txt i{color:var(--rp)!important}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b){margin:8px 0;padding:8px 8px 10px;background:#fdf9f6;border-radius:10px;color:#6b625c!important;font-size:11px;line-height:1.4;text-align:center}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) br{display:none}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b){display:block;margin:8px 0 5px;font:italic 500 13px/1.3 Poppins,sans-serif!important;color:#5F8069!important}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b):first-child{margin-top:0}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b) a{font:inherit!important;color:inherit!important;text-decoration:underline;text-underline-offset:3px}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > :is(a,i){display:inline-block;margin:2px 0;padding:2px 7px;background:#e3ebe2;border-radius:6px;color:#4f6f59!important;font-style:normal;text-decoration:none}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > i{background:none;outline:1px dashed #a9b8a8;outline-offset:-1px;color:#6b625c!important}
+.post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > a:hover{background:#75957F;color:#fff!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b){background:#0d0d0d;color:#cfcfcf!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) :is(strong,b){color:#75957F!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > a{background:#222b25;color:#B9CBB0!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > a:hover{background:#75957F;color:#fff!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-liens-and-sujets div[align="center"]:has(strong,b) > i{outline-color:#4a5a4f;color:#a5a5a5!important}
