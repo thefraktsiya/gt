@@ -13,3 +13,17 @@
 .post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"] font[color$="B9CBB0"]{color:#B9CBB0!important;font-weight:400!important}
 .post_profile[id="1280"] font[face="georgia" i],.post_profile[id="1280"] font[face="georgia" i] *{font-family:'Poppins',sans-serif!important}
 .post_profile[id="1280"] .field-preliens-attendus .field_separator{display:none!important}
+.post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img){border-color:transparent;background-clip:padding-box;outline-color:var(--textColor,#8a817a)}
+.post_profile[id="1280"] .field-les-petits-details div[align="center"] img{filter:brightness(1.5) contrast(1.05)}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img){border-color:#0d0d0d;outline-color:#75957F}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-les-petits-details div[align="center"] img{filter:brightness(1.25)}
+.post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"]{background:#fdf9f6;color:#6b625c!important}
+.post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"] font[color]{color:#5F8069!important}
+.post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"] font[color$="B9CBB0"]{color:#5F8069!important;font-weight:700!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"]{background:#0d0d0d;color:#eee!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"] font[color]{color:#75957F!important}
+[data-color-scheme="dark"] .post_profile[id="1280"] .field-les-petits-details div[align="center"]:has(img)+div[align="center"] font[color$="B9CBB0"]{color:#B9CBB0!important;font-weight:400!important}
+.nh-sig .nh-txt{background:#fdf9f6;color:#6b625c}
+.nh-sig .nh-txt b,.nh-sig .nh-txt i{color:#5F8069!important}
+[data-color-scheme="dark"] .nh-sig .nh-txt{background:#0e0e0e;color:#cfcfcf}
+[data-color-scheme="dark"] .nh-sig .nh-txt b,[data-color-scheme="dark"] .nh-sig .nh-txt i{color:var(--rp)!important}
